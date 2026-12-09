@@ -1,0 +1,11 @@
+[
+  {
+    "document": "This Lease Agreement is made on 01/04/2026 between Mr. Ramesh Kumar (Lessor) and Ms. Anita Rao (Lessee) for a flat in Tumkur. The Lessee shall pay monthly rent of Rs. 12,000 on or before the 5th of each month. A refundable security deposit of Rs. 60,000 shall be paid at signing. The lease runs for 11 months. Either party may terminate this agreement by giving 30 days written notice. If rent is delayed beyond 10 days, the Lessee shall pay a penalty of 2% per month.",
+    "reference_summary": "Anita Rao rents a flat in Tumkur from Ramesh Kumar for 11 months at Rs. 12,000 a month, with a Rs. 60,000 refundable deposit. Either side can end it with 30 days notice, and late rent attracts a 2% monthly penalty.",
+    "qa": [
+      {"q": "What is the monthly rent?", "a": "Rs. 12,000"},
+      {"q": "How much notice is needed to terminate?", "a": "30 days written notice"},
+      {"q": "What is the penalty for late rent?", "a": "2% per month"}
+    ]
+  }
+]
